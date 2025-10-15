@@ -1,0 +1,6 @@
+Este archivo solo es para poder guardar mi progreso en el juego Bandit de Overthewire.org
+
+Nivel 0
+ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+
+Para conectarme por ssh la sintaxys es ssh bandit0@bandit.labs.overthewire.org -p 2220
