@@ -3,4 +3,32 @@ Este archivo solo es para poder guardar mi progreso en el juego Bandit de Overth
 Nivel 0
 ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
 
-Para conectarme por ssh la sintaxys es ssh bandit0@bandit.labs.overthewire.org -p 2220
+// Para conectarme por ssh la sintaxys es 
+// ssh bandit0@bandit.labs.overthewire.org -p 2220
+
+Nivel 1
+263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+
+// Para salir del servidor tienes que ejecutar exit
+// CTRL + D ayuda a salir del archivo abierto con el comando cat
+
+// Cuando un archivo comienza con "-" se puede confundir con un comando 
+// por lo que es mejor especificarlo asi, esto se llama "dashed filename" o "nombre de archivo discontinuo"
+// cat ./-
+
+Nivel 2
+MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+
+// En los sistemas antiguos igual causaba conflictos escribir con espacios en los archivos entonces para evitar problemas
+// si un archivo tiene espacios le ponemos comillas y ya ""
+
+// Nivel 3
+2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+
+// Para poder ver los archivos ocultos dentro de una carpeta o en general se usa el comando
+// -a
+
+
+
+
+
